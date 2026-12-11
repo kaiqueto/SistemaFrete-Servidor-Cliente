@@ -104,7 +104,6 @@ public class AtendimentoCliente implements Runnable {
             throw new FreteInvalidoException("Nome do cliente não informado.");
         }
 
-        // Pode lancar NumberFormatException (tratada em run)
         double peso = Double.parseDouble(partes[2].trim().replace(',', '.'));
 
         if (peso <= 0 || peso > PESO_MAXIMO) {

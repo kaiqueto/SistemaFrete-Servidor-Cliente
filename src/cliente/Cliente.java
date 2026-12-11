@@ -94,7 +94,6 @@ public class Cliente {
         }
     }
 
-    // Mostra "3" em vez de "3.0"
     private static String formatarPeso(String peso) {
         double p = Double.parseDouble(peso);
         return (p == Math.floor(p)) ? String.valueOf((long) p) : String.valueOf(p).replace('.', ',');
